@@ -1,0 +1,14 @@
+# Render Blueprint: Render reads this file when you choose New > Blueprint and pick this repository.
+services:
+  - type: web
+    name: pechay-leaf-restorer
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"

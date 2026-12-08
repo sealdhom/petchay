@@ -1,0 +1,8 @@
+# Runtime for the Render web service (no PyTorch: the GAN runs with ONNX Runtime to fit in 512 MB RAM)
+gradio>=5.30,<6
+huggingface_hub<1.0
+onnxruntime>=1.18
+numpy
+opencv-python-headless
+Pillow
+pillow-heif
